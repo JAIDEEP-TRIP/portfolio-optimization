@@ -1,5 +1,5 @@
 Strategy,Final Value ($),Total Return (%),Annualized Sharpe,Max Drawdown (%)
-MPT Portfolio,9742.54,-2.57,-0.7491,-13.29
-S&P 500 Buy & Hold,10199.02,1.99,-0.1,-11.46
-MA Crossover (5/20),9735.22,-2.65,-0.978,-9.27
-CNN Fear Gated MPT,8857.93,-11.42,-1.5185,-14.59
+MPT Portfolio,9875.04,-1.25,-0.6957,-13.81
+S&P 500 Buy & Hold,10245.45,2.45,-0.0686,-11.46
+MA Crossover (5/20),9754.72,-2.45,-0.9502,-9.27
+CNN Fear Gated MPT,9174.37,-8.26,-1.1787,-13.05
